@@ -30,16 +30,8 @@ public class TarefaService {
 
 
 
-    /*public TarefaService(TarefaRepository tarefaRepository) {
-        this.tarefaRepository = tarefaRepository;
-    };
-    /*public TarefaRepository cadastrarTarefa( Long id, String titulo){
 
-        if(tarefaRepository.isPresent()){
-            throw new IllegalArgumentException("Tarefa existente");
-        }
-        return tarefaRepository.salvar(Tarefa);
-    };//
+
 
 
 }
